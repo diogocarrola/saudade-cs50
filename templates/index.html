@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saudade — your digital friend</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Saudade</h1>
+        <p class="subtitle">A gentle friend when you need one</p>
+      </div>
+      
+      <div id="chat" class="chat"></div>
+      
+      <form id="form" class="input-form">
+        <input 
+          id="input" 
+          type="text"
+          autocomplete="off" 
+          placeholder="Share what's on your mind..." 
+          maxlength="500"
+        />
+        <button type="submit" id="send-btn">Send</button>
+      </form>
+      
+      <div class="disclaimer">
+        <p>
+          💙 <strong>Saudade</strong> is a friendly chatbot and not a replacement for professional mental health support.
+          If you're in crisis, please reach out to a trusted person or emergency services.
+        </p>
+      </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
